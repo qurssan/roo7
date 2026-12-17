@@ -1,0 +1,12 @@
+Package: usteer
+Version: 2022.08.18~7d2b17c9-r1
+Depends: libc, libubox20240329, libubus20250102, libblobmsg-json20240329, libnl-tiny1
+Source: feeds/packages/net/usteer
+SourceName: usteer
+License: GPL-2.0-only
+Section: net
+SourceDateEpoch: 1761894239
+Maintainer: David Bauer <mail@david-bauer.net>
+Architecture: mipsel_24kc
+Installed-Size: 81920
+Description:  OpenWrt AP roaming assist daemon

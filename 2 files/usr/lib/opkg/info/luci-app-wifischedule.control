@@ -1,0 +1,13 @@
+Package: luci-app-wifischedule
+Version: 25.302.55195~bfcef12
+Depends: libc, luci-base, wifischedule
+Source: feeds/luci/applications/luci-app-wifischedule
+SourceName: luci-app-wifischedule
+License: ISC
+Section: luci
+SourceDateEpoch: 1761751195
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 20480
+Description:  Turns WiFi on and off according to a schedule

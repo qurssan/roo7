@@ -1,0 +1,4 @@
+/etc/modules.d/nft-nat
+/lib/modules/6.6.86/nft_masq.ko
+/lib/modules/6.6.86/nft_nat.ko
+/lib/modules/6.6.86/nft_chain_nat.ko

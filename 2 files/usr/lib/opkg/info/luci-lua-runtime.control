@@ -1,0 +1,13 @@
+Package: luci-lua-runtime
+Version: 25.302.55195~bfcef12
+Depends: libc, luci-base, lua, luci-lib-base, luci-lib-nixio, luci-lib-ip, luci-lib-jsonc, libubus-lua, liblucihttp-lua, ucode-mod-lua
+Source: feeds/luci/modules/luci-lua-runtime
+SourceName: luci-lua-runtime
+License: Apache-2.0
+Section: luci
+SourceDateEpoch: 1761751195
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: mipsel_24kc
+Installed-Size: 153600
+Description:  LuCI Lua runtime libraries

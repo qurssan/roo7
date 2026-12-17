@@ -1,0 +1,57 @@
+{#
+	Argon is a clean HTML5 theme for LuCI. It is based on luci-theme-material Argon Template
+
+	luci-theme-argon
+	Copyright 2020 Jerrykuku <jerrykuku@qq.com>
+
+	Have a bug? Please create an issue here on GitHub!
+	https://github.com/jerrykuku/luci-theme-argon/issues
+
+	luci-theme-material:
+	Copyright 2015 Lutty Yang <lutty@wcan.in>
+
+	Agron Theme
+	https://demos.creative-tim.com/argon-dashboard/index.html
+
+	Licensed to the public under the Apache License 2.0
+-#}
+
+</div>
+<!-- added style="text-wrap: auto" but on this page it is still not the best solution. I will take it to consideration next time :) -->
+<footer style="text-wrap: auto">
+	<div>
+<span class="my-footer">
+  <strong>MOONLINK Soft</strong> — MOON-LINK
+  &nbsp;•&nbsp; 📞 <a href="tel:+9677729266990">779266990</a>
+  &nbsp;•&nbsp; 📞 <a href="tel:+967782637773">782637773</a>
+  &nbsp;•&nbsp; 💬 <a href="https://wa.me/967782637773" target="_blank">WhatsApp</a>
+   &nbsp;•&nbsp; 💬 <a href="https://wa.me/967782637773" target="_blank" style="color:#00d2ff;">WhatsApp</a>
+  &nbsp;•&nbsp; 📍 Aden, Yemen
+</span>
+<!--<span class="footer-separator">|</span>
+<span class="my-footer" style="font-weight:bold; color:#00d2ff;">
+  🌙 moon-Link technology — تطوير فريق مون لينك
+  &nbsp;•&nbsp; 📞 <a href="tel:+967782637773" style="color:#00d2ff;">782637773</a>
+ </span>-->
+</div>
+</footer>
+</div>
+</div>
+<script>
+	// thanks for Jo-Philipp Wich <jow@openwrt.org>
+	var luciLocation = {{ ctx.path }};
+	var winHeight = window.innerHeight;
+	window.addEventListener('resize', function () {
+		var winWidth = window.innerWidth;
+		if(winWidth < 600){
+			var newHeight = window.innerHeight;
+			var keyboradHeight = newHeight - winHeight;
+			var ftcElement = document.querySelector(".ftc");
+			if (ftcElement) {
+				ftcElement.style.bottom = (keyboradHeight + 30) + "px";
+			}
+		}
+	});
+</script>
+</body>
+</html>

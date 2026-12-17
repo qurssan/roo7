@@ -1,0 +1,12 @@
+Package: base-files
+Version: 1658~0425664679
+Depends: libc, netifd, jsonfilter, usign, openwrt-keyring, ubi-utils, fstools, fwtool, procd, procd-seccomp, busybox
+Source: feeds/base/base-files
+SourceName: base-files
+License: GPL-2.0
+Section: base
+SourceDateEpoch: 1744585655
+URL: http://openwrt.org/
+Architecture: mipsel_24kc
+Installed-Size: 337920
+Description:  This package contains a base filesystem and system scripts for OpenWrt.

@@ -1,0 +1,13 @@
+Package: luci-app-usteer
+Version: 25.302.55195~bfcef12
+Depends: libc, luci-base, usteer
+Source: feeds/luci/applications/luci-app-usteer
+SourceName: luci-app-usteer
+License: Apache-2.0
+Section: luci
+SourceDateEpoch: 1761751195
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 40960
+Description:  LuCI usteer app for js based luci

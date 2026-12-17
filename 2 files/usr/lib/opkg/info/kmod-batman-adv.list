@@ -1,0 +1,7 @@
+/lib/upgrade/keep.d/kmod-batman-adv
+/etc/uci-defaults/99-migrate-batadv_hardif
+/lib/modules/6.6.86/batman-adv.ko
+/lib/netifd/proto/batadv_vlan.sh
+/lib/netifd/proto/batadv_hardif.sh
+/lib/netifd/proto/batadv.sh
+/etc/modules.d/batman-adv

@@ -1,0 +1,2 @@
+/lib/modules/6.6.86/nf_conncount.ko
+/etc/modules.d/nf-conncount

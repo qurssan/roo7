@@ -1,0 +1,11 @@
+Package: luci-theme-argon
+Version: 2.4.3
+Depends: libc, wget, jsonfilter
+Source: package/luci-theme-argon
+SourceName: luci-theme-argon
+Section: luci
+SourceDateEpoch: 1757604683
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 599633
+Description:  Argon Theme

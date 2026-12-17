@@ -1,0 +1,4 @@
+/lib/modules/6.6.86/xt_state.ko
+/lib/modules/6.6.86/xt_conntrack.ko
+/lib/modules/6.6.86/xt_CT.ko
+/etc/modules.d/ipt-conntrack

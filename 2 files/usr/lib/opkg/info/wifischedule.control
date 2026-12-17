@@ -1,0 +1,12 @@
+Package: wifischedule
+Version: 1.1.0-r0
+Depends: libc
+Source: feeds/packages/net/wifischedule
+SourceName: wifischedule
+License: PRPL
+Section: net
+SourceDateEpoch: 1761894239
+Maintainer: Nils Koenig <openwrt@newk.it> 
+Architecture: all
+Installed-Size: 30720
+Description:  Turns WiFi on and off according to a schedule defined in UCI.

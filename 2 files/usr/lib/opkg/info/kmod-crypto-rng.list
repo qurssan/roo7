@@ -1,0 +1,4 @@
+/lib/modules/6.6.86/drbg.ko
+/lib/modules/6.6.86/jitterentropy_rng.ko
+/etc/modules.d/09-crypto-rng
+/lib/modules/6.6.86/rng.ko
